@@ -6,7 +6,7 @@
     "price": 3.50,
     "unit": "bolsa",
     "description": "Arroz extra de grano largo, seleccionado y limpio, ideal para todo tipo de preparaciones caseras. Rinde más y queda suelto.",
-    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783400828/img_arroz_1k_n6tner.webp",
     "featured": true,
     "stock": 80
   },
@@ -17,7 +17,7 @@
     "price": 3.20,
     "unit": "bolsa",
     "description": "Azúcar rubia de primera calidad, perfecta para repostería, bebidas y uso diario en el hogar.",
-    "image": "https://images.unsplash.com/photo-1583228888350-c73ad9caec1f?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783400553/img_azucar_rubia_1k_vrlp4z.webp",
     "featured": false,
     "stock": 60
   },
@@ -28,7 +28,7 @@
     "price": 7.90,
     "unit": "botella",
     "description": "Aceite vegetal puro y saludable. Sin colesterol, ideal para frituras y aderezos.",
-    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783400852/img_aceite_primor_1l_uta8p6.webp",
     "featured": true,
     "stock": 45
   },
@@ -39,7 +39,7 @@
     "price": 2.80,
     "unit": "paquete",
     "description": "Fideos tipo spaghetti de semola de trigo duro. Consistencia perfecta al cocinarlos.",
-    "image": "https://images.unsplash.com/photo-1551462147-37885acc36f1?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783400876/img_lavaggi_spaghetti_xx6j9t.webp",
     "featured": false,
     "stock": 70
   },
@@ -50,7 +50,7 @@
     "price": 1.20,
     "unit": "bolsa",
     "description": "Sal yodada de mesa, finamente molida. Enriquecida con yodo para una alimentación saludable.",
-    "image": "https://images.unsplash.com/photo-1590779033100-9f60a05a013d?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783400735/img_sal_marina_ytl6vs.webp",
     "featured": false,
     "stock": 100
   },
@@ -61,7 +61,7 @@
     "price": 4.50,
     "unit": "bolsa",
     "description": "Frijol canario seleccionado, limpio y sin impurezas. Excelente fuente de proteínas vegetales.",
-    "image": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783400710/img_frijol_canario_cx18ny.webp",
     "featured": false,
     "stock": 40
   },
@@ -72,7 +72,7 @@
     "price": 4.80,
     "unit": "lata",
     "description": "Leche evaporada entera Gloria. Rica en calcio y proteínas, perfecta para el desayuno y recetas.",
-    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783401559/img_leche_gloria_400g_gpm9mg.webp",
     "featured": true,
     "stock": 90
   },
@@ -83,7 +83,7 @@
     "price": 8.50,
     "unit": "pote",
     "description": "Yogurt batido sabor fresa. Suave, cremoso y delicioso. Ideal para el desayuno o como snack.",
-    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783401603/img_yogurt_gloria_fresa_1k_ftu6ei.webp",
     "featured": false,
     "stock": 25
   },
@@ -94,7 +94,7 @@
     "price": 1.00,
     "unit": "botella",
     "description": "Agua mineral natural de manantial. Sin gas, refrescante y pura. La más vendida en la región.",
-    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783401648/agua_san_luis_625ml_u8cvqc.webp",
     "featured": false,
     "stock": 120
   },
@@ -105,7 +105,7 @@
     "price": 5.50,
     "unit": "botella",
     "description": "La bebida de sabor nacional. Refrescante y única, perfecta para compartir en familia.",
-    "image": "https://images.unsplash.com/photo-1568657624422-1b8713e79461?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783401696/img_inkakola_1.5l_v6gzqj.webp",
     "featured": true,
     "stock": 50
   },
@@ -116,7 +116,7 @@
     "price": 6.50,
     "unit": "unidad",
     "description": "Queso fresco artesanal, suave y cremoso. Ideal para ensaladas, sándwiches y desayunos.",
-    "image": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783401757/queso_fresco_250g_ol00ge.webp",
     "featured": false,
     "stock": 20
   },
@@ -127,7 +127,7 @@
     "price": 2.00,
     "unit": "caja",
     "description": "Jugo de durazno con trozos de fruta real. Refrescante y nutritivo, sin conservantes artificiales.",
-    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783401805/jugo_pulp_durazno_300ml_y82w6g.webp",
     "featured": false,
     "stock": 55
   },
@@ -138,7 +138,7 @@
     "price": 12.50,
     "unit": "bolsa",
     "description": "Detergente en polvo de alta eficiencia. Elimina manchas difíciles y deja la ropa con aroma fresco.",
-    "image": "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783402456/img_detergente_ariel_1k_nxvkj2.webp",
     "featured": true,
     "stock": 35
   },
@@ -149,7 +149,7 @@
     "price": 2.50,
     "unit": "barra",
     "description": "Jabón de lavar ropa clásico y efectivo. Ideal para manchas de grasa y uso diario.",
-    "image": "https://images.unsplash.com/photo-1542038335240-86aea625b913?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783402557/img_jabon_bolivar_230g_ilktxb.webp",
     "featured": false,
     "stock": 60
   },
@@ -160,7 +160,7 @@
     "price": 4.00,
     "unit": "botella",
     "description": "Lejía desinfectante de uso doméstico. Limpia, desinfecta y blanquea baños, cocinas y pisos.",
-    "image": "https://images.unsplash.com/photo-1584813470613-5b1c1cad3d69?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783402479/img_clorox_1l_eew2wz.webp",
     "featured": false,
     "stock": 40
   },
@@ -171,7 +171,7 @@
     "price": 15.90,
     "unit": "frasco",
     "description": "Shampoo anticaspa con acción suavizante. Limpieza profunda y cabello saludable desde la raíz.",
-    "image": "https://images.unsplash.com/photo-1701992678972-d5a053ad0fb0?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783402509/img_shampoo_hs_i8oqd2.webp",
     "featured": false,
     "stock": 22
   },
@@ -182,7 +182,7 @@
     "price": 6.80,
     "unit": "paquete",
     "description": "Papel higiénico doble hoja, suave y resistente. Máximo confort para toda la familia.",
-    "image": "https://images.unsplash.com/photo-1618034229737-cb68d1277aa1?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783402422/img_elite_ph_4_okndxk.webp",
     "featured": true,
     "stock": 48
   },
@@ -193,7 +193,7 @@
     "price": 5.20,
     "unit": "tarro",
     "description": "Lavavajillas en crema con aroma a limón. Corta grasa y deja los platos brillantes.",
-    "image": "https://images.unsplash.com/photo-1583907659441-addbe699e921?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783402533/img_ayudin_500g_sctgtb.webp",
     "featured": false,
     "stock": 30
   },
@@ -204,7 +204,7 @@
     "price": 5.90,
     "unit": "bolsa",
     "description": "Pan de molde suave y esponjoso. Ideal para sándwiches, tostadas y el desayuno familiar.",
-    "image": "https://images.unsplash.com/photo-1626423642275-6d0df1662c96?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783403366/img_pan_molde_bimbo_500g_k8ch3b.webp",
     "featured": false,
     "stock": 30
   },
@@ -215,7 +215,7 @@
     "price": 3.50,
     "unit": "paquete",
     "description": "Las clásicas galletas de chocolate con relleno de crema de vainilla. Irresistibles a toda hora.",
-    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783403386/img_oreo_119g_fxiuwh.webp",
     "featured": true,
     "stock": 65
   },
@@ -226,7 +226,7 @@
     "price": 2.00,
     "unit": "bolsa",
     "description": "Papitas fritas Lay's clásicas, crujientes y deliciosas. El snack favorito para compartir.",
-    "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783403526/img_chips_lays_38g_ygunex.webp",
     "featured": false,
     "stock": 80
   },
@@ -237,7 +237,7 @@
     "price": 1.50,
     "unit": "unidad",
     "description": "Chocolate con maní Sublime, el favorito de los peruanos. Dulce, crujiente e irresistible.",
-    "image": "https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783403497/img_chocolate_sublime_35g_g467dj.webp",
     "featured": true,
     "stock": 100
   },
@@ -248,7 +248,7 @@
     "price": 4.20,
     "unit": "paquete",
     "description": "Galletas de soda crujientes y saladas. Perfectas para el queso, mermelada o solas como snack.",
-    "image": "https://images.unsplash.com/photo-1601316374308-50067f1004e8?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783403435/img_soda_field_pack_8u_ezxfhd.webp",
     "featured": false,
     "stock": 45
   },
@@ -259,7 +259,7 @@
     "price": 1.80,
     "unit": "paquete",
     "description": "Caramelos mentolados refrescantes. Alivian la garganta y dan un aliento fresco todo el día.",
-    "image": "https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=900&h=700&q=80",
+    "image": "https://res.cloudinary.com/foowkla9/image/upload/v1783403461/img_halls_mentol_12u_o24js0.webp",
     "featured": false,
     "stock": 90
   }
